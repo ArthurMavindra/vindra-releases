@@ -1,4 +1,4 @@
-<p align="center"><img src="banner.svg" alt="Vindra" width="100%"></p>
+<p align="center"><img src="banner.svg" alt="Vindra Team" width="100%"></p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/versi-1.0.9-f5122f?style=for-the-badge" alt="Versi 1.0.9">
