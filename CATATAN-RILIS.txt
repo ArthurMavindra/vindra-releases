@@ -1,6 +1,0 @@
-Tag: v1.0.9
-Judul: Vindra 1.0.9
-
-Rilis Vindra 1.0.9.
-Tanggal update: 28 Desember 2026
-Unduh Vindra.apk di bawah. Laporkan bug lewat tab Issues.
