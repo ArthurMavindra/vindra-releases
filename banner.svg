@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" font-family="Arial,sans-serif">
+<rect width="1200" height="360" rx="20" fill="#09080a"/>
+<circle cx="980" cy="140" r="90" fill="#f5122f" opacity=".85"/>
+<path d="M760 360 1010 0h50L810 360zM880 360 1130 0h14L894 360z" fill="#f5122f" opacity=".35"/>
+<text x="80" y="185" font-size="130" font-weight="900" font-style="italic" fill="#f4f1f2">VIN<tspan fill="#f5122f">DRA</tspan></text>
+<rect x="86" y="212" width="120" height="6" fill="#f5122f"/>
+<text x="86" y="268" font-size="30" fill="#c9c4c7">Rilis resmi untuk Android</text>
+</svg>

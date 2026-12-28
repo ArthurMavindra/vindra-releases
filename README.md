@@ -1,0 +1,36 @@
+<p align="center"><img src="banner.svg" alt="Vindra" width="100%"></p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/versi-1.0.9-f5122f?style=for-the-badge" alt="Versi 1.0.9">
+<img src="https://img.shields.io/badge/Android-7.1%2B-111111?style=for-the-badge&logo=android" alt="Android 7.1+">
+<img src="https://img.shields.io/badge/update-28%20Des%202026-c0c0c0?style=for-the-badge" alt="Update 28 Des 2026">
+</p>
+
+<h3 align="center"><a href="../../releases/latest">⬇️ Unduh Vindra</a></h3>
+
+---
+
+## 📱 Informasi aplikasi
+| | |
+|---|---|
+| Versi | 1.0.9 |
+| Package | `com.vindra.app` |
+| Ukuran | 5,5 MB |
+| Minimal | Android 7.1 (API 25) |
+| Izin | Internet, status jaringan, notifikasi, tugas latar belakang |
+
+## 🛠️ Cara pasang
+1. Unduh `Vindra.apk` dari halaman Releases.
+2. Buka file-nya, lalu izinkan instal dari sumber tersebut bila diminta.
+3. Tekan **Instal**.
+
+## 🔐 Cek keaslian (SHA-256)
+```
+99748bedb027969d7734ee6c26e78798594caf5d999cd19d5e074af25b8f3d90
+```
+
+## 📚 Dokumen
+[Perubahan](CHANGELOG.md) · [Keamanan](SECURITY.md) · [Privasi](PRIVACY.md) · [Lapor bug](LAPOR-BUG.md)
+
+## ✉️ Kontak
+**arthurmavindra01@gmail.com**
