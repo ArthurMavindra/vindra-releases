@@ -42,8 +42,24 @@
 99748bedb027969d7734ee6c26e78798594caf5d999cd19d5e074af25b8f3d90
 ```
 
+<details>
+<summary><b>📜 Ketentuan Penggunaan</b></summary>
+
+**Dilarang:** spam, menghina pengguna lain, curang pada EXP atau Premium, memodifikasi aplikasi, dan menyerang server.
+
+| Pelanggaran | Sanksi |
+|---|---|
+| Pertama | Peringatan atau blokir 3 hari |
+| Kedua | Blokir 7 hari |
+| Ketiga | Blokir 30 hari |
+| Berat | Blokir permanen |
+
+[Baca selengkapnya](TERMS.md)
+
+</details>
+
 ## 📚 Dokumen
-[Perubahan](CHANGELOG.md) · [Keamanan](SECURITY.md) · [Privasi](PRIVACY.md) · [Lapor bug](LAPOR-BUG.md)
+[Perubahan](CHANGELOG.md) · [Keamanan](SECURITY.md) · [Privasi](PRIVACY.md) · [Ketentuan](TERMS.md) · [Lapor bug](LAPOR-BUG.md)
 
 ## ✉️ Kontak
 **arthurmavindra01@gmail.com**
