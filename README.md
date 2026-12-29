@@ -10,6 +10,19 @@
 
 ---
 
+## 📖 Tentang Vindra
+**Vindra** adalah aplikasi Android yang memudahkan penggemar anime menemukan, mengikuti, dan mengelola tontonan favorit dalam satu tempat.
+
+### ✨ Fitur Utama
+- **Jelajah:** pencarian cepat dan kategori genre
+- **Terbaru:** informasi episode yang baru tayang
+- **Jadwal:** kalender tayang mingguan
+- **Detail:** skor, genre, dan sinopsis berbahasa Indonesia
+- **Koleksi:** favorit, riwayat, dan subscribe
+- **Profil:** level, EXP, dan minigame
+
+<sub>Data anime: MyAnimeList · AniList</sub>
+
 ## 📱 Informasi aplikasi
 | | |
 |---|---|
