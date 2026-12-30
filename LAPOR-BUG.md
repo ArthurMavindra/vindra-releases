@@ -1,5 +1,5 @@
 # 🐞 Lapor bug
-Buat laporan di tab [Issues](../../issues) atau email **arthurmavindra01@gmail.com**.
+Buat laporan di tab [Issues](../../issues) atau email **support.vindrateam@gmail.com**.
 
 Sertakan:
 - Versi Vindra
