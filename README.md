@@ -62,4 +62,4 @@
 [Perubahan](CHANGELOG.md) · [Keamanan](SECURITY.md) · [Privasi](PRIVACY.md) · [Ketentuan](TERMS.md) · [Lapor bug](LAPOR-BUG.md)
 
 ## ✉️ Kontak
-**arthurmavindra01@gmail.com**
+**support.vindrateam@gmail.com**
