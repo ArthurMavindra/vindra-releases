@@ -4,4 +4,4 @@
 - Kami tidak pernah meminta kata sandi atau kode OTP.
 
 ## Lapor masalah keamanan
-Kirim email ke **arthurmavindra01@gmail.com**. Jangan tulis di Issues karena bisa dibaca publik.
+Kirim email ke **support.vindrateam@gmail.com**. Jangan tulis di Issues karena bisa dibaca publik.
